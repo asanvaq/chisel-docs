@@ -9,7 +9,7 @@ myst:
 # How to install Chisel
 
 To install the latest version of Chisel, you can choose any of the following
-methods:
+methods below:
 
 - {ref}`install_chisel_binary`
 - {ref}`install_chisel_source`
