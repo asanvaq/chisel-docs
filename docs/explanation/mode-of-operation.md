@@ -51,22 +51,6 @@ the corresponding package tarballs.
 </td>
   </tr>
 
-<!-- MO 3 -->
-  <tr>
-    <td>
-      <div class="arrow-box">3. Install package slices</div>
-    </td>
-    <td>
-
-Chisel groups and merges all slice definitions per package. Then,
-for every package, it extracts the **specified slices' paths** into
-the provided root file system. Files ownership (UID:GID) is not
-preserved during this process. The owner of the extracted files
-is the current user.
-
-</td>
-  </tr>
-
 <!-- MO 4 -->
   <tr>
     <td>
