@@ -35,22 +35,6 @@ definitions<slice_definitions_ref>` while validating the release and checking fo
 </td>
   </tr>
 
-
-<!-- MO 2 -->
-  <tr>
-    <td>
-      <div class="arrow-box">2. Talk to archives and fetch packages</div>
-    </td>
-    <td>
-
-Chisel talks to the {ref}`chisel_yaml_format_spec_archives` directly.
-It fetches, validates and parses their `InRelease` files.
-It then resolves which archive holds the **requested** packages and fetches
-the corresponding package tarballs.
-
-</td>
-  </tr>
-
 <!-- MO 3 -->
   <tr>
     <td>
