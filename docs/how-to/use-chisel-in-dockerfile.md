@@ -16,7 +16,7 @@ chiseled Docker image.
 
 Let's set some goals for our chiseled image. Consider a Python 3 image, which
 contains a Python 3 interpreter and is able to run Python 3 scripts and
-commands. The image must:
+commands. The image must have the following:
 
 - have `python3` as the [image entrypoint]
 - be able to run Python 3 scripts
